@@ -1,0 +1,16 @@
+.banner {
+    background-image: url(../images/banner-8377.webp);
+    background-size: cover;
+    background-position: center;
+}
+.dishes img {
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+.about_btn img {
+    width: 20px;
+}
+.menu_last {
+    margin-top: 34px;
+}
